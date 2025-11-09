@@ -1,0 +1,36 @@
+<main>
+  <input type="number" placeholder="id" [(ngModel)]="prodictObject.id">
+  <input type="text" placeholder="name"[(ngModel)]="prodictObject.name">
+  <input type="number" placeholder="price" [(ngModel)]="prodictObject.price">
+  <input type="text" placeholder="image" [(ngModel)]="prodictObject.image">
+  <select id="" [(ngModel)]="prodictObject.nuts">
+    <option value="true">nuts</option>
+    <option value="false">without</option>
+  </select>
+  <select id="" [(ngModel)]="prodictObject.vegeterian">
+    <option value="true">vegy</option>
+    <option value="false">not vegy</option>
+  </select>
+  <select id="" [(ngModel)]="prodictObject.spicines">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+  </select>
+  <input type="number"
+  placeholder="category Id"
+  [(ngModel)]="prodictObject.categoryId"
+  >
+
+  <button class="btn btn-danger" (click)="save()"></button>
+</main>
+
+<div class="card" style="width: 18rem;" *ngFor="let el of productArr; ">
+  <img [src]="el.image" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{el.name}}</h5>
+    <p class="card-text">{{el.price}}</p>
+    <p>{{el.nuts == true? "has nuts" : "doesn't have nuts"}}</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
